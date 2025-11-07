@@ -1,0 +1,13 @@
+# Build artifacts
+[Bb]in/
+[Oo]bj/
+
+# User-specific files
+*.User
+*.usersecrets.id
+
+# Secrets (NEVER upload secrets)
+appsettings.Development.json
+
+# VS temporary files
+.vs/
